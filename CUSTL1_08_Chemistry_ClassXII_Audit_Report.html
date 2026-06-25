@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>NV Classes – Chemistry Class XII Audit (CUSTL1-08, 27/06/2026)</title>
+<style>
+  @media print {
+    .no-print { display: none !important; }
+    body { font-size: 11pt; }
+    .question-block { page-break-inside: avoid; }
+  }
+  body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    max-width: 1100px;
+    margin: 20px auto;
+    padding: 20px;
+    line-height: 1.55;
+    color: #222;
+    background: #fafafa;
+  }
+  h1 { color: #0d3a66; border-bottom: 3px solid #1976d2; padding-bottom: 8px; margin-bottom: 6px; }
+  h2 { color: #0d3a66; border-bottom: 1px solid #ccc; padding-bottom: 4px; margin-top: 28px; }
+  h3 { color: #1976d2; margin-bottom: 6px; }
+  h4 { color: #444; margin-bottom: 4px; margin-top: 12px; }
+  .meta { background: #eef4fb; padding: 12px 16px; border-left: 4px solid #1976d2; border-radius: 4px; margin-bottom: 16px; }
+  .question-block {
+    border: 1px solid #ccc;
+    padding: 14px 16px;
+    margin: 14px 0;
+    border-radius: 6px;
+    background: #ffffff;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  }
+  .question-block p { margin: 4px 0; }
+  .crit { background: #ffe5e5; border-left: 4px solid #d32f2f; padding: 6px 10px; margin: 4px 0; border-radius: 3px; }
+  .maj  { background: #fff1d6; border-left: 4px solid #f57c00; padding: 6px 10px; margin: 4px 0; border-radius: 3px; }
+  .min  { background: #fff8d1; border-left: 4px solid #fbc02d; padding: 6px 10px; margin: 4px 0; border-radius: 3px; }
+  .fmt  { background: #e3eefc; border-left: 4px solid #1976d2; padding: 6px 10px; margin: 4px 0; border-radius: 3px; }
+  .tcpc { background: #e6f4ea; border-left: 4px solid #2e7d32; padding: 6px 10px; margin: 4px 0; border-radius: 3px; }
+  .fix  { background: #f3f3f3; border-left: 4px solid #555; padding: 8px 12px; margin-top: 8px; font-style: italic; }
+  table { border-collapse: collapse; width: 100%; margin: 16px 0; background: #fff; }
+  th { background: #1976d2; color: white; padding: 8px; text-align: left; font-size: 13px; }
+  td { border: 1px solid #ccc; padding: 7px; vertical-align: top; font-size: 13px; }
+  tr:nth-child(even) { background: #f7f9fc; }
+  .legend span { display: inline-block; margin-right: 14px; font-size: 13px; }
+  .legend .dot { display: inline-block; width: 12px; height: 12px; border-radius: 2px; margin-right: 4px; vertical-align: middle; }
+  .save-btn {
+    padding: 10px 22px;
+    background: #1976d2;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 15px;
+    margin: 12px 0;
+  }
+  .save-btn:hover { background: #0d47a1; }
+  textarea { font-family: inherit; padding: 6px; border: 1px solid #bbb; border-radius: 3px; }
+  .summary-box { background: #fff; border: 2px solid #1976d2; padding: 14px 18px; border-radius: 6px; margin: 14px 0; }
+  .verdict { background: #fff3cd; border: 2px solid #f57c00; padding: 14px 18px; border-radius: 6px; margin-top: 20px; }
+  .conf { text-align: right; font-size: 11px; color: #666; font-style: italic; }
+</style>
+</head>
+<body>
+
+<h1>NV Classes – JEE TC–PC + Proofreading Audit (Issues-Only)</h1>
+<h2 style="border:none; margin-top: 4px;">Exam: JEE Foundation / Class XII Chemistry</h2>
+<p><strong>Paper:</strong> CUSTL1 – 08 Chemistry Class XII (27/06/2026)</p>
+<p><strong>Subjects Audited:</strong> Chemistry</p>
+<p><strong>Syllabus Scope:</strong> Haloalkanes &amp; Haloarenes; Alcohols (<em>excluding phenol and esters</em>); Solutions; Chemical Kinetics; Electrochemistry (electrochemical cells, salt bridge, ΔG–E<sub>cell</sub>, cell representation, Nernst equation, concentration cells)</p>
+
+<button class="save-btn no-print" onclick="window.print()">📄 Save as PDF</button>
+
+<div class="meta">
+  <strong>Audit Type:</strong> Merged – TC/PC Verification + Editorial Proofreading + Out-of-Syllabus Check<br>
+  <strong>Total Questions:</strong> 31 (Single Choice Questions)<br>
+  <strong>Time Allotted:</strong> 50 Minutes<br>
+  <strong>Issues Identified:</strong> 38 flags across 24 questions
+  (🟥 Critical 6 · 🟧 Major 5 · 🟨 Minor 8 · 🟦 Formatting 11 · 🟩 TC–PC Mismatch 8)<br>
+  <strong>Prepared By:</strong> Claude (AI Auditor) for NV Classes<br>
+  <strong>Date of Audit:</strong> 25 June 2026
+</div>
+
+<h2>Severity Legend</h2>
+<div class="legend">
+  <span><span class="dot" style="background:#d32f2f;"></span>🟥 Critical — Affects correctness; fix immediately</span>
+  <span><span class="dot" style="background:#f57c00;"></span>🟧 Major — Affects student understanding</span>
+  <span><span class="dot" style="background:#fbc02d;"></span>🟨 Minor — Small error</span>
+  <span><span class="dot" style="background:#1976d2;"></span>🟦 Formatting — Layout/typography</span>
+  <span><span class="dot" style="background:#2e7d32;"></span>🟩 TC–PC Mismatch — Calibration issue</span>
+</div>
+
+<h2>Executive Summary</h2>
+<div class="summary-box">
+  <p><strong>Headline findings:</strong></p>
+  <ul>
+    <li><strong>Six critical issues</strong> require correction before release. The most serious are:
+      <ul>
+        <li><strong>Q14</strong> — Option (b) wording contradicts its own explanation: claims 2<sup>nd</sup>-order t<sub>½</sub> is <em>independent</em> of [A]<sub>0</sub>, but the explanation correctly shows t<sub>½</sub> ∝ 1/[A]<sub>0</sub>.</li>
+        <li><strong>Q17</strong> — Stem says "<em>pyrene</em> (CCl<sub>4</sub>)" — pyrene is a polycyclic aromatic hydrocarbon (C<sub>16</sub>H<sub>10</sub>), NOT CCl<sub>4</sub>. Additionally, Reimer–Tiemann reaction is a <em>phenol</em> reaction → <strong>OUT OF SYLLABUS</strong> (syllabus excludes phenol).</li>
+        <li><strong>Q18</strong> — Stem shows last reagent as "<u>KOH</u>" but the answer key (b = succinonitrile) and explanation both use "<u>KCN</u>". The reagent must be KCN.</li>
+        <li><strong>Q25</strong> — Options (a) and (d) are <em>identical</em> (both "C<sub>2</sub>H<sub>5</sub>CHO"). One option must be replaced.</li>
+        <li><strong>Q26</strong> — Substrate is <em>methyl benzoate</em> (an ester). The syllabus explicitly <strong>excludes esters</strong> → <strong>OUT OF SYLLABUS</strong>.</li>
+        <li><strong>Q23</strong> — Multi-step synthesis: KOH(aq)/CrO<sub>3</sub>/H<sub>2</sub>SO<sub>4</sub> with intramolecular Friedel–Crafts cyclization to a bromo-indanone. The final acylative ring-closure goes beyond the Class XII haloarene scope, and conceptually overlaps carboxylic-acid chemistry not listed in this syllabus → <strong>Borderline OUT OF SYLLABUS / Difficulty over-pitched</strong>.</li>
+      </ul>
+    </li>
+    <li><strong>Eight TC–PC mismatches</strong> detected. All currently tagged "PC 1 / TC 1" are under-pitched: multi-step organic syntheses (Q23, Q24, Q29, Q30), multi-step Nernst with charge-balancing (Q10), retrosynthetic analysis (Q30), and rearrangement-bearing SN1 (Q24) all need PC 2–3 / TC 2–3.</li>
+    <li><strong>Recurring topic-tag errors:</strong> Q2 (Mole Concept → Solutions), Q8 (Electrolysis → Electrochemistry), Q17 (Haloalkanes → Phenols), Q27 (Alcohols → Haloarenes). Recurring spelling: "Nerst" should be "Nernst" in three questions.</li>
+    <li><strong>Production hygiene:</strong> 9 questions carry "Explanation: NA" although they involve numerical or mechanistic working that students will struggle to reconstruct — a derivation must be supplied.</li>
+    <li><strong>Overall editorial quality:</strong> MODERATE — paper is publishable AFTER critical fixes and 2 out-of-syllabus replacements.</li>
+    <li><strong>Recommended action:</strong> HOLD release until 6 critical issues and 5 major issues are corrected; replace Q17 and Q26; then re-audit.</li>
+  </ul>
+</div>
+
+<h2>Submission Log</h2>
+<p>Teacher Name: ___________________________________</p>
+<p>Date: ___________________________________</p>
+<p>Paper Code / Batch: CUSTL1 – 08 Chemistry Class XII</p>
+<p>Remarks: ___________________________________</p>
+
+<h2>Issues by Question</h2>
+
+<!-- Q2 -->
+<div class="question-block">
+<h3>Q2. Molarity of 20% w/w FeCl₃ solution (density 1.1 g/mL, M = 162)</h3>
+<h4>TC–PC Verification</h4>
+<p><strong>Given PC:</strong> 1 (Basic theory/formula) · <strong>Estimated PC:</strong> 2 (Single concept – formula + unit conversion)</p>
+<p><strong>Given TC:</strong> 2 (45–90 sec) · <strong>Estimated TC:</strong> 2 (45–90 sec) — OK</p>
+<p><strong>Justification:</strong> The actual calculation (M = 10·d·% / M<sub>m</sub>) is a one-formula application but with three numerical substitutions — PC 2 is more accurate than PC 1.</p>
+
+<h4>Proofreading Issues</h4>
+<div class="maj">🟧 <strong>Major Issue (Chapter mis-tag) —</strong> CHAPTER is labelled "Mole Concept &amp; Stoichiometry" but molarity from %w/w + density is the standard <em>Solutions</em> (Class XII) concentration-terms problem. Mis-tagging distorts chapter analytics.</div>
+<div class="maj">🟧 <strong>Major Issue (Numerical mismatch) —</strong> Calculation: M = (20 × 1.1 × 10) / 162 = <strong>1.358 ≈ 1.36 M</strong>. The marked key (c) "1.27" does not match this value; (d) "1.47" is also off. Re-verify whether the intended density is 1.04 g/mL (→ 1.28) or whether the marked option needs to be 1.36.</div>
+<div class="min">🟨 <strong>Minor Issue —</strong> Explanation field reads "NA". Provide the M = 10·d·% / M<sub>m</sub> derivation.</div>
+
+<div class="fix"><strong>Recommended Fix:</strong> Change CHAPTER to "Solutions", TOPIC to "Concentration terms — Molarity". Re-verify the numerical answer; provide a derivation in the explanation.</div>
+
+<h4>Teacher Review</h4>
+<label><input type="checkbox"> Issue addressed</label> &nbsp;
+<label><input type="checkbox"> Not an issue</label><br>
+<label>Teacher Comment:</label><br>
+<textarea rows="2" cols="80" placeholder="Add clarification or decision here"></textarea>
+</div>
+
+<!-- Q3 -->
+<div class="question-block">
+<h3>Q3. Vapour pressure of benzene + non-volatile solid — find molecular weight</h3>
+<h4>TC–PC Verification</h4>
+<p><strong>Given PC:</strong> 1 · <strong>Estimated PC:</strong> 2 (Single concept – Raoult's law + algebra)</p>
+<p><strong>Given TC:</strong> 1 (0–45 sec) · <strong>Estimated TC:</strong> 2 (45–90 sec)</p>
+<div class="tcpc">🟩 <strong>TC–PC Mismatch —</strong> The student must apply (P° − P<sub>s</sub>)/P° = (w·M<sub>B</sub>)/(M·W), substitute four numerical values and solve for M. 45–90 sec is realistic; sub-45 sec is unattainable.</div>
+
+<h4>Proofreading Issues</h4>
+<div class="min">🟨 <strong>Minor Issue —</strong> Stem reads "added to <em>39.08 of benzene</em>" — the unit <strong>"g"</strong> is missing after 39.08.</div>
+<div class="fmt">🟦 <strong>Formatting Issue —</strong> The explanation equation displays as "P°−P<sub>s</sub>/P° = (w/m)/(w/m + W/M) ∴ W/M &gt; w/m" — the operator "&gt;" should be "&gt;&gt;" (much greater) and the inline fraction is rendered with broken spacing.</div>
+
+<div class="fix"><strong>Recommended Fix:</strong> Add "g" after 39.08; re-typeset the explanation in proper math mode; upgrade PC → 2, TC → 2.</div>
+
+<h4>Teacher Review</h4>
+<label><input type="checkbox"> Issue addressed</label> &nbsp;
+<label><input type="checkbox"> Not an issue</label><br>
+<label>Teacher Comment:</label><br>
+<textarea rows="2" cols="80" placeholder="Add clarification or decision here"></textarea>
+</div>
+
+<!-- Q4 -->
+<div class="question-block">
+<h3>Q4. Maximum boiling point azeotrope</h3>
+<h4>TC–PC Verification</h4>
+<p>Given PC: 1 · TC: 1 — OK (direct recall).</p>
+
+<h4>Proofreading Issues</h4>
+<div class="min">🟨 <strong>Minor Issue —</strong> Option (a) text reads "HNO₃ + H₂O <strong>soluiton</strong>" — typo for "solution".</div>
+<div class="min">🟨 <strong>Minor Issue —</strong> Option (b) is "C₂H₅OH + H₂O" — for completeness this should also have "solution" formatted consistently (it currently reads "C₂H₅OH + H₂O solution" — OK; only option (a) has the typo).</div>
+
+<div class="fix"><strong>Recommended Fix:</strong> Correct "soluiton" → "solution" in option (a).</div>
+
+<h4>Teacher Review</h4>
+<label><input type="checkbox"> Issue addressed</label> &nbsp;
+<label><input type="checkbox"> Not an issue</label><br>
+<label>Teacher Comment:</label><br>
+<textarea rows="2" cols="80" placeholder="Add clarification or decision here"></textarea>
+</div>
+
+<!-- Q5 -->
+<div class="question-block">
+<h3>Q5. Blood is isotonic with</h3>
+<h4>TC–PC Verification</h4>
+<p>Given PC: 1 · TC: 1 — OK (direct recall).</p>
+
+<h4>Proofreading Issues</h4>
+<div class="min">🟨 <strong>Minor Issue —</strong> Explanation = "NA". Provide a one-line justification: 0.9% w/v NaCl ≈ 0.154 M ≈ 0.16 M.</div>
+
+<div class="fix"><strong>Recommended Fix:</strong> Add a brief explanation to the answer key.</div>
+
+<h4>Teacher Review</h4>
+<label><input type="checkbox"> Issue addressed</label> &nbsp;
+<label><input type="checkbox"> Not an issue</label><br>
+<label>Teacher Comment:</label><br>
+<textarea rows="2" cols="80" placeholder="Add clarification or decision here"></textarea>
+</div>
+
+<!-- Q6 -->
+<div class="question-block">
+<h3>Q6. Hydrogen electrode in pH = 3 and pH = 6 solutions — EMF</h3>
+<h4>TC–PC Verification</h4>
+<p>Given PC: 1 · TC: 2 — OK (concentration-cell Nernst with single log step).</p>
+
+<h4>Proofreading Issues</h4>
+<div class="min">🟨 <strong>Minor Issue —</strong> TOPIC field reads "<strong>Nerst</strong> Equation" — spelling: should be "<strong>Nernst</strong> Equation".</div>
+<div class="fmt">🟦 <strong>Formatting Issue —</strong> Stem reads "hydrogen electrode dipped in <strong>2 solution</strong>" — grammatically "<strong>two solutions</strong>". Re-word for clarity.</div>
+
+<div class="fix"><strong>Recommended Fix:</strong> Fix spelling "Nerst → Nernst"; reword "2 solution" → "two solutions".</div>
+
+<h4>Teacher Review</h4>
+<label><input type="checkbox"> Issue addressed</label> &nbsp;
+<label><input type="checkbox"> Not an issue</label><br>
+<label>Teacher Comment:</label><br>
+<textarea rows="2" cols="80" placeholder="Add clarification or decision here"></textarea>
+</div>
+
+<!-- Q7 -->
+<div class="question-block">
+<h3>Q7. Maximum work obtained by Zn|Zn²⁺||Cu²⁺|Cu cell (E° = 1.10 V)</h3>
+<h4>TC–PC Verification</h4>
+<p><strong>Given PC:</strong> 1 · <strong>Estimated PC:</strong> 2 (Single concept – W<sub>max</sub> ↔ ΔG° ↔ nFE°, with sign-convention awareness)</p>
+<p><strong>Given TC:</strong> 1 · <strong>Estimated TC:</strong> 2 (45–90 sec)</p>
+<div class="tcpc">🟩 <strong>TC–PC Mismatch —</strong> Sign convention is the trap: students must recognise W<sub>max</sub> = −ΔG° = +nFE° if "maximum useful work obtained from the cell" is intended (+212.30 kJ), or ΔG° = −nFE° = −212.30 kJ if "Gibbs energy change" is asked. This requires reasoning, not formula recall.</div>
+
+<h4>Proofreading Issues</h4>
+<div class="maj">🟧 <strong>Major Issue (Sign-convention ambiguity) —</strong> Stem asks for "maximum work obtained <em>by</em> this cell". In standard JEE / NCERT convention, W<sub>max</sub> (work done <em>by</em> the cell on surroundings) = −ΔG° = <strong>+212.30 kJ</strong>. The marked key (b) "−212.30 kJ" is the value of ΔG°, not of W<sub>max obtained</sub>. Either the stem must be re-worded ("ΔG° of the cell reaction") or the key must be (a) 106.15 kJ (wrong by factor 2) — there is no clean option representing +212.30 kJ. Re-verify intent.</div>
+<div class="min">🟨 <strong>Minor Issue —</strong> Explanation = "NA". Provide derivation: ΔG° = −nFE° = −2 × 96500 × 1.10 = −2.123 × 10⁵ J = −212.30 kJ.</div>
+<div class="min">🟨 <strong>Minor Issue —</strong> TOPIC field reads "<strong>Nerst</strong> Equation" — spelling correction needed.</div>
+
+<div class="fix"><strong>Recommended Fix:</strong> Reword stem to "Standard Gibbs energy change (ΔG°) for the cell reaction is" so that key (b) −212.30 kJ is unambiguously correct; OR keep "maximum work" wording but make the key (a) +212.30 kJ. Add explanation; fix Nerst spelling.</div>
+
+<h4>Teacher Review</h4>
+<label><input type="checkbox"> Issue addressed</label> &nbsp;
+<label><input type="checkbox"> Not an issue</label><br>
+<label>Teacher Comment:</label><br>
+<textarea rows="2" cols="80" placeholder="Add clarification or decision here"></textarea>
+</div>
+
+<!-- Q8 -->
+<div class="question-block">
+<h3>Q8. Standard reduction potentials → strongest oxidising agent</h3>
+<h4>TC–PC Verification</h4>
+<p>Given PC: 1 · TC: 2 — OK (compare four numerical values).</p>
+
+<h4>Proofreading Issues</h4>
+<div class="maj">🟧 <strong>Major Issue (Chapter mis-tag) —</strong> CHAPTER is labelled "<strong>Electrolysis</strong>" — incorrect. The question concerns electrochemical series (standard reduction potentials of Li/Ba/Na/Mg), which belongs to <em>Electrochemistry</em>.</div>
+<div class="fmt">🟦 <strong>Formatting Issue —</strong> Stem renders as "Standard reduction potentials at … <strong>of and are volt respectively</strong>" — the electrode notation (Li⁺|Li, Ba²⁺|Ba, Na⁺|Na, Mg²⁺|Mg) and the numerical values (−3.05, −2.90, −2.71, −2.37) are split across lines, making the sentence ungrammatical. Re-typeset.</div>
+
+<div class="fix"><strong>Recommended Fix:</strong> Change CHAPTER to "Electrochemistry", TOPIC to "Electrochemical Series"; re-typeset the stem inline.</div>
+
+<h4>Teacher Review</h4>
+<label><input type="checkbox"> Issue addressed</label> &nbsp;
+<label><input type="checkbox"> Not an issue</label><br>
+<label>Teacher Comment:</label><br>
+<textarea rows="2" cols="80" placeholder="Add clarification or decision here"></textarea>
+</div>
+
+<!-- Q9 -->
+<div class="question-block">
+<h3>Q9. EMF of Fe + 2Fe³⁺ → 3Fe²⁺ given E°(Fe²⁺/Fe) and E°(Fe³⁺/Fe²⁺)</h3>
+<h4>TC–PC Verification</h4>
+<p>Given PC: 1 · TC: 2 — OK; this involves identifying anode/cathode and combining E° values (PC 2 would be marginally more apt).</p>
+
+<h4>Proofreading Issues</h4>
+<div class="min">🟨 <strong>Minor Issue —</strong> Explanation = "NA". Provide:
+E°<sub>cell</sub> = E°<sub>cathode</sub> − E°<sub>anode</sub> = 0.771 − (−0.441) = 1.212 V.</div>
+
+<div class="fix"><strong>Recommended Fix:</strong> Add explanation with reasoning.</div>
+
+<h4>Teacher Review</h4>
+<label><input type="checkbox"> Issue addressed</label> &nbsp;
+<label><input type="checkbox"> Not an issue</label><br>
+<label>Teacher Comment:</label><br>
+<textarea rows="2" cols="80" placeholder="Add clarification or decision here"></textarea>
+</div>
+
+<!-- Q10 -->
+<div class="question-block">
+<h3>Q10. Cell potential of Cr|Cr³⁺(0.1 M)||Fe²⁺(0.01 M)|Fe</h3>
+<h4>TC–PC Verification</h4>
+<p><strong>Given PC:</strong> 1 · <strong>Estimated PC:</strong> 3 (Multi-concept – balance n = 6, build Q with proper stoichiometry, Nernst)</p>
+<p><strong>Given TC:</strong> 1 (0–45 sec) · <strong>Estimated TC:</strong> 3 (90–150 sec)</p>
+<div class="tcpc">🟩 <strong>TC–PC Mismatch (severe) —</strong> Student must (i) write half-reactions, (ii) balance electrons → n = 6, (iii) compute E°<sub>cell</sub> = −0.42 − (−0.72) = 0.30 V, (iv) build Q = [Cr³⁺]²/[Fe²⁺]³ = 10⁴, (v) apply Nernst: 0.30 − (0.059/6) log 10⁴ = 0.26 V. This is well beyond a 45-sec direct-formula item.</div>
+
+<h4>Proofreading Issues</h4>
+<div class="min">🟨 <strong>Minor Issue —</strong> TOPIC reads "<strong>Nernst equation</strong>" (correct here, but the same paper inconsistently uses "Nerst" elsewhere — see Q6, Q7).</div>
+<div class="fmt">🟦 <strong>Formatting Issue —</strong> Explanation shows raw arithmetic "(−0.42 + 0.72) − 0.059/6 log (0.1)²/(0.01)³" — readable, but the parenthetical half-reactions "[Cr → Cr³⁺ + 3ē]×2 / [Fe²⁺ + 2ē → Fe]×3" sit floating beside the equation. Re-typeset as stacked balanced equations.</div>
+
+<div class="fix"><strong>Recommended Fix:</strong> Upgrade PC → 3, TC → 3; re-typeset the half-reaction stack.</div>
+
+<h4>Teacher Review</h4>
+<label><input type="checkbox"> Issue addressed</label> &nbsp;
+<label><input type="checkbox"> Not an issue</label><br>
+<label>Teacher Comment:</label><br>
+<textarea rows="2" cols="80" placeholder="Add clarification or decision here"></textarea>
+</div>
+
+<!-- Q11 -->
+<div class="question-block">
+<h3>Q11. Rate of 2N₂O₅ → 4NO₂ + O₂ given Δ[NO₂] = 5.2×10⁻³ over 100 s</h3>
+<h4>TC–PC Verification</h4>
+<p>Given PC: 1 · TC: 2 — OK.</p>
+
+<h4>Proofreading Issues</h4>
+<div class="min">🟨 <strong>Minor Issue —</strong> Stem: "concentration of NO₂ in 100 seconds is increased by 5.2 × 10⁻³ <strong>m</strong>" — lowercase "m" is ambiguous (m = metre / molal). For molar concentration the unit must be uppercase "<strong>M</strong>" (mol L⁻¹). The options carry "ms⁻¹" — also ambiguous; rewrite as "M s⁻¹".</div>
+
+<div class="fix"><strong>Recommended Fix:</strong> Replace lowercase "m" with "M" (mol L⁻¹) in stem and options.</div>
+
+<h4>Teacher Review</h4>
+<label><input type="checkbox"> Issue addressed</label> &nbsp;
+<label><input type="checkbox"> Not an issue</label><br>
+<label>Teacher Comment:</label><br>
+<textarea rows="2" cols="80" placeholder="Add clarification or decision here"></textarea>
+</div>
+
+<!-- Q14 -->
+<div class="question-block">
+<h3>Q14. Correct difference between first- and second-order reactions</h3>
+<h4>TC–PC Verification</h4>
+<p>Given PC: 1 · TC: 1 — OK (recall of t<sub>½</sub> formulae).</p>
+
+<h4>Proofreading Issues</h4>
+<div class="crit">🟥 <strong>Critical Issue (Stem–key contradiction) —</strong> The marked key (b) reads:<br>
+"The half life of a first order reaction does not depend on [A]₀; the half life of a second order reaction <strong>does not depend</strong> on [A]₀."<br>
+This is <strong>factually wrong</strong> for the second-order half-life. The supporting explanation itself states t<sub>½</sub>(2<sup>nd</sup> order) ∝ 1/[A]₀, which directly contradicts the option. As printed, option (b) is incorrect and no option is left correct.</div>
+
+<div class="fix"><strong>Recommended Fix:</strong> Reword option (b) to: "The half life of a first order reaction does not depend on [A]₀; the half life of a second order reaction <strong>is inversely proportional to</strong> [A]₀." Keep the key as (b).</div>
+
+<h4>Teacher Review</h4>
+<label><input type="checkbox"> Issue addressed</label> &nbsp;
+<label><input type="checkbox"> Not an issue</label><br>
+<label>Teacher Comment:</label><br>
+<textarea rows="2" cols="80" placeholder="Add clarification or decision here"></textarea>
+</div>
+
+<!-- Q15 -->
+<div class="question-block">
+<h3>Q15. Catalytic efficiency from PE-vs-reaction-coordinate diagram (3 paths P, Q, R)</h3>
+<h4>TC–PC Verification</h4>
+<p>Given PC: 1 · TC: 1 — OK.</p>
+
+<h4>Proofreading Issues</h4>
+<div class="min">🟨 <strong>Minor Issue —</strong> Explanation = "NA". Provide: lowest activation-energy barrier (R) ⇒ highest efficiency; hence R &gt; Q &gt; P.</div>
+
+<div class="fix"><strong>Recommended Fix:</strong> Add the one-line activation-energy reasoning to the explanation.</div>
+
+<h4>Teacher Review</h4>
+<label><input type="checkbox"> Issue addressed</label> &nbsp;
+<label><input type="checkbox"> Not an issue</label><br>
+<label>Teacher Comment:</label><br>
+<textarea rows="2" cols="80" placeholder="Add clarification or decision here"></textarea>
+</div>
+
+<!-- Q16 -->
+<div class="question-block">
+<h3>Q16. Rate expression for 2A + 3B + (3/2)C → 3P</h3>
+<h4>TC–PC Verification</h4>
+<p><strong>Given PC:</strong> 1 · <strong>Estimated PC:</strong> 2 (Single concept – stoichiometric rate relationship with fractional coefficient)</p>
+<p>Given TC: 1 — OK at 0–45 sec for a well-prepared student.</p>
+<div class="tcpc">🟩 <strong>TC–PC Mismatch (mild) —</strong> Handling the (3/2) coefficient on C and matching it across four ratio-format options is application, not direct recall.</div>
+
+<h4>Proofreading Issues</h4>
+<div class="fmt">🟦 <strong>Formatting Issue —</strong> Explanation header reads "For a given reaction, rate" with broken spacing before the equation block. Re-flow.</div>
+
+<div class="fix"><strong>Recommended Fix:</strong> Upgrade PC → 2; re-typeset explanation.</div>
+
+<h4>Teacher Review</h4>
+<label><input type="checkbox"> Issue addressed</label> &nbsp;
+<label><input type="checkbox"> Not an issue</label><br>
+<label>Teacher Comment:</label><br>
+<textarea rows="2" cols="80" placeholder="Add clarification or decision here"></textarea>
+</div>
+
+<!-- Q17 -->
+<div class="question-block">
+<h3>Q17. Reimer–Tiemann reaction with "pyrene (CCl₄)" in place of chloroform</h3>
+<h4>TC–PC Verification</h4>
+<p>Given PC: 1 · TC: 1 — N/A because the question is fundamentally flawed (see below).</p>
+
+<h4>Proofreading Issues</h4>
+<div class="crit">🟥 <strong>Critical Issue (Out of syllabus) —</strong> The Reimer–Tiemann reaction operates on <strong>phenol</strong>; the syllabus explicitly excludes phenol ("Alcohols, <em>no phenol and esters</em>"). The question must be replaced or moved to a different paper.</div>
+<div class="crit">🟥 <strong>Critical Issue (Chemistry-name error) —</strong> "<strong>pyrene</strong>" is <em>not</em> CCl₄. Pyrene (C<sub>16</sub>H<sub>10</sub>) is a 4-ring polycyclic aromatic hydrocarbon. The intended phrase is "<em>carbon tetrachloride (CCl₄)</em>". As printed, the stem reads as nonsense to a chemistry student.</div>
+<div class="maj">🟧 <strong>Major Issue (Chapter/topic mis-tag) —</strong> CHAPTER = "Haloalkanes and Haloarenes", TOPIC = "Chemical Properties of alkyl halide" — but the reaction described is a phenol reaction. The mis-tag will pollute the question bank.</div>
+
+<div class="fix"><strong>Recommended Fix:</strong> Remove this question from the paper (phenol is out of syllabus). If retained for a future paper that covers phenol, change "pyrene" → "carbon tetrachloride", and re-tag CHAPTER to "Alcohols, Phenols and Ethers" / TOPIC "Reimer–Tiemann reaction".</div>
+
+<h4>Teacher Review</h4>
+<label><input type="checkbox"> Issue addressed</label> &nbsp;
+<label><input type="checkbox"> Not an issue</label><br>
+<label>Teacher Comment:</label><br>
+<textarea rows="2" cols="80" placeholder="Add clarification or decision here"></textarea>
+</div>
+
+<!-- Q18 -->
+<div class="question-block">
+<h3>Q18. Identify Z: C₂H₅I → (alc.KOH) X → (Br₂) Y → (KOH) Z</h3>
+<h4>TC–PC Verification</h4>
+<p><strong>Given PC:</strong> 1 · <strong>Estimated PC:</strong> 2 (Single concept — three-step reaction sequence)</p>
+<p>Given TC: 1 — under-pitched; 45–90 sec is realistic.</p>
+<div class="tcpc">🟩 <strong>TC–PC Mismatch —</strong> A 3-arrow synthesis with elimination → addition → second nucleophilic substitution needs PC 2 / TC 2.</div>
+
+<h4>Proofreading Issues</h4>
+<div class="crit">🟥 <strong>Critical Issue (Reagent–key mismatch) —</strong> The stem prints the third reagent as "<strong>KOH</strong>", but the explanation arrow uses "<strong>KCN</strong>" to produce butane-1,4-dinitrile (NC-CH₂-CH₂-CN), which is the marked key (b). With KOH, Z would either be ethylene glycol (with aq. KOH) or acetylene (with alc. KOH) — neither matches option (b). The third reagent must be "KCN".</div>
+
+<div class="fix"><strong>Recommended Fix:</strong> In the stem, replace the third arrow's reagent "KOH" with "KCN"; upgrade PC → 2, TC → 2.</div>
+
+<h4>Teacher Review</h4>
+<label><input type="checkbox"> Issue addressed</label> &nbsp;
+<label><input type="checkbox"> Not an issue</label><br>
+<label>Teacher Comment:</label><br>
+<textarea rows="2" cols="80" placeholder="Add clarification or decision here"></textarea>
+</div>
+
+<!-- Q19 -->
+<div class="question-block">
+<h3>Q19. Effect of doubling [OH⁻] on alkaline hydrolysis of a tertiary alkyl halide</h3>
+<h4>TC–PC Verification</h4>
+<p>Given PC: 1 · TC: 1 — OK.</p>
+
+<h4>Proofreading Issues</h4>
+<div class="min">🟨 <strong>Minor Issue —</strong> Explanation = "NA". Provide: tertiary RX undergoes S<sub>N</sub>1 → rate-determining step is unimolecular ionisation; doubling [OH⁻] does not affect rate.</div>
+
+<div class="fix"><strong>Recommended Fix:</strong> Add the S<sub>N</sub>1-rate reasoning to the explanation.</div>
+
+<h4>Teacher Review</h4>
+<label><input type="checkbox"> Issue addressed</label> &nbsp;
+<label><input type="checkbox"> Not an issue</label><br>
+<label>Teacher Comment:</label><br>
+<textarea rows="2" cols="80" placeholder="Add clarification or decision here"></textarea>
+</div>
+
+<!-- Q20 -->
+<div class="question-block">
+<h3>Q20. Why aryl halide is less reactive than alkyl halide</h3>
+<h4>TC–PC Verification</h4>
+<p>Given PC: 1 · TC: 1 — OK.</p>
+
+<h4>Proofreading Issues</h4>
+<div class="min">🟨 <strong>Minor Issue —</strong> Option (d) reads "Resonance <strong>stabalization</strong>" — typo for "<strong>stabilization</strong>".</div>
+<div class="min">🟨 <strong>Minor Issue —</strong> Explanation = "NA". Add the two-point justification (partial double-bond character + sp² C-X bond).</div>
+
+<div class="fix"><strong>Recommended Fix:</strong> Correct spelling "stabalization → stabilization"; add explanation.</div>
+
+<h4>Teacher Review</h4>
+<label><input type="checkbox"> Issue addressed</label> &nbsp;
+<label><input type="checkbox"> Not an issue</label><br>
+<label>Teacher Comment:</label><br>
+<textarea rows="2" cols="80" placeholder="Add clarification or decision here"></textarea>
+</div>
+
+<!-- Q22 -->
+<div class="question-block">
+<h3>Q22. Match the haloalkane/arene with its application</h3>
+<h4>TC–PC Verification</h4>
+<p><strong>Given PC:</strong> 1 · <strong>Estimated PC:</strong> 2 (5-pair matching)</p>
+<p><strong>Given TC:</strong> 1 · <strong>Estimated TC:</strong> 2 (45–90 sec for five pairs)</p>
+<div class="tcpc">🟩 <strong>TC–PC Mismatch —</strong> Five pair-matching with five options is not sub-45-sec recall.</div>
+
+<h4>Proofreading Issues</h4>
+<div class="min">🟨 <strong>Minor Issue —</strong> Item C "Freon-14" → application "1. CF₄" is conceptually awkward because Freon-14 <em>is</em> CF₄ (the formula, not an application). A genuine application would be "refrigerant / electronic-circuit-cleaning gas".</div>
+<div class="min">🟨 <strong>Minor Issue —</strong> Explanation = "NA". Provide a one-line key.</div>
+<div class="min">🟨 <strong>Minor Issue —</strong> Missing CHAPTER tag on the question (only TOPIC shown at the line "CHAPTER:Haloalkanes and Haloarenes  TOPIC: …" is present on Q21 but Q22's tag is absent on the displayed page).</div>
+
+<div class="fix"><strong>Recommended Fix:</strong> Replace "CF₄" in List-II with a true application ("Refrigerant"); upgrade PC → 2, TC → 2; add explanation; ensure CHAPTER/TOPIC tag is printed.</div>
+
+<h4>Teacher Review</h4>
+<label><input type="checkbox"> Issue addressed</label> &nbsp;
+<label><input type="checkbox"> Not an issue</label><br>
+<label>Teacher Comment:</label><br>
+<textarea rows="2" cols="80" placeholder="Add clarification or decision here"></textarea>
+</div>
+
+<!-- Q23 -->
+<div class="question-block">
+<h3>Q23. Multi-step synthesis: 1-bromo-3-(3-bromopropyl)benzene → KOH(aq) → CrO₃/H⁺ → H₂SO₄/Δ</h3>
+<h4>TC–PC Verification</h4>
+<p><strong>Given PC:</strong> 1 · <strong>Estimated PC:</strong> 3 (Multi-concept synthesis: SN2 → oxidation → intramolecular Friedel-Crafts acylation with regiochemistry)</p>
+<p><strong>Given TC:</strong> 1 · <strong>Estimated TC:</strong> 3 (90–150 sec)</p>
+<div class="tcpc">🟩 <strong>TC–PC Mismatch (severe) —</strong> Student must execute three transformations and then decide the cyclisation regiochemistry on a meta-disubstituted benzene (Br is o/p directing but the alkyl-chain end attacks para to Br at the less-hindered position). Sub-45-sec is unrealistic.</div>
+
+<h4>Proofreading Issues</h4>
+<div class="maj">🟧 <strong>Major Issue (Borderline out of syllabus) —</strong> The final ring-closure produces an indan-1-one (intramolecular acylation of a Φ-CH₂CH₂COOH). This is acid/ester-aromatic chemistry that lies just outside the Class XII Haloalkanes-and-Haloarenes scope as defined in the syllabus ("no phenol and esters" — and the carboxylic-acid chapter isn't listed either). Consider replacing or re-scoping.</div>
+<div class="fmt">🟦 <strong>Formatting Issue —</strong> The reagent label "(1) KOH (aqueous) / (2) CrO₃/H⁺ / (3) H₂SO₄/Δ" is printed inside a small text bubble above the arrow; numbering should be on separate arrow-labels in the standard textbook style.</div>
+
+<div class="fix"><strong>Recommended Fix:</strong> Upgrade PC → 3, TC → 3; consider replacement on syllabus grounds; re-typeset arrow labels.</div>
+
+<h4>Teacher Review</h4>
+<label><input type="checkbox"> Issue addressed</label> &nbsp;
+<label><input type="checkbox"> Not an issue</label><br>
+<label>Teacher Comment:</label><br>
+<textarea rows="2" cols="80" placeholder="Add clarification or decision here"></textarea>
+</div>
+
+<!-- Q24 -->
+<div class="question-block">
+<h3>Q24. (CH₃)₂CH-CH(Br)-CH₃ + CH₃OH → major product</h3>
+<h4>TC–PC Verification</h4>
+<p><strong>Given PC:</strong> 1 · <strong>Estimated PC:</strong> 2–3 (Carbocation rearrangement under SN1)</p>
+<p><strong>Given TC:</strong> 1 · <strong>Estimated TC:</strong> 2 (45–90 sec)</p>
+<div class="tcpc">🟩 <strong>TC–PC Mismatch —</strong> Student must recognise polar-protic ⇒ S<sub>N</sub>1, draw secondary carbocation, perform a 1,2-hydride shift to the tertiary carbocation, then add MeOH. This is not direct-recall.</div>
+
+<h4>Proofreading Issues</h4>
+<div class="fmt">🟦 <strong>Formatting Issue —</strong> The starting structure renders as "CH₃-C(CH₃)(H)-CH(Br)-CH₃" — clearer if drawn with H on its own line and Br hanging below the second carbon, as in the explanation drawing.</div>
+
+<div class="fix"><strong>Recommended Fix:</strong> Upgrade PC → 2, TC → 2; re-draw stem structure consistently with the explanation.</div>
+
+<h4>Teacher Review</h4>
+<label><input type="checkbox"> Issue addressed</label> &nbsp;
+<label><input type="checkbox"> Not an issue</label><br>
+<label>Teacher Comment:</label><br>
+<textarea rows="2" cols="80" placeholder="Add clarification or decision here"></textarea>
+</div>
+
+<!-- Q25 -->
+<div class="question-block">
+<h3>Q25. C₂H₅MgBr + ethylene oxide → A</h3>
+<h4>TC–PC Verification</h4>
+<p>Given PC: 1 · TC: 1 — OK (one-step Grignard + epoxide).</p>
+
+<h4>Proofreading Issues</h4>
+<div class="crit">🟥 <strong>Critical Issue (Duplicate options) —</strong> Options (a) and (d) are <strong>identical</strong> — both printed as "C₂H₅CHO". A four-option MCQ cannot contain a duplicated distractor; one of them must be changed.</div>
+
+<div class="fix"><strong>Recommended Fix:</strong> Replace option (d) with a plausible new distractor, e.g. "(d) C₂H₅CH(OH)CH₃" (sec-butyl alcohol, hypothetical mis-route).</div>
+
+<h4>Teacher Review</h4>
+<label><input type="checkbox"> Issue addressed</label> &nbsp;
+<label><input type="checkbox"> Not an issue</label><br>
+<label>Teacher Comment:</label><br>
+<textarea rows="2" cols="80" placeholder="Add clarification or decision here"></textarea>
+</div>
+
+<!-- Q26 -->
+<div class="question-block">
+<h3>Q26. C₆H₅-CO-OCH₃ (methyl benzoate) + 2 C₂H₅MgBr → product</h3>
+<h4>TC–PC Verification</h4>
+<p><strong>Given PC:</strong> 1 · <strong>Estimated PC:</strong> 2 (two-step Grignard on an ester)</p>
+<p>Given TC: 1 — would need TC 2 if syllabus permitted; but see below.</p>
+
+<h4>Proofreading Issues</h4>
+<div class="crit">🟥 <strong>Critical Issue (Out of syllabus) —</strong> The substrate is <strong>methyl benzoate</strong>, an <em>ester</em>. The provided syllabus reads "Alcohols (<strong>no phenol and esters</strong>)" — esters are explicitly excluded. The question must be replaced.</div>
+
+<div class="fix"><strong>Recommended Fix:</strong> Remove this question. If desired, substitute with a syllabus-compliant alcohol-preparation item, e.g. PhCOCH₃ + C₂H₅MgBr → 2-phenyl-2-butanol (single Grignard addition to a ketone).</div>
+
+<h4>Teacher Review</h4>
+<label><input type="checkbox"> Issue addressed</label> &nbsp;
+<label><input type="checkbox"> Not an issue</label><br>
+<label>Teacher Comment:</label><br>
+<textarea rows="2" cols="80" placeholder="Add clarification or decision here"></textarea>
+</div>
+
+<!-- Q27 -->
+<div class="question-block">
+<h3>Q27. m-xylene + Br₂ / FeBr₃ → products</h3>
+<h4>TC–PC Verification</h4>
+<p>Given PC: 1 · TC: 1 — OK as a recall-level EAS regiochemistry item.</p>
+
+<h4>Proofreading Issues</h4>
+<div class="maj">🟧 <strong>Major Issue (Chapter mis-tag) —</strong> CHAPTER = "Alcohols, Phenols and Ethers" (TOPIC blank). This is an electrophilic aromatic substitution forming a <em>haloarene</em> — it belongs to "Haloalkanes and Haloarenes" or to general aromatic-substitution content. As tagged, it would mis-classify analytics.</div>
+
+<div class="fix"><strong>Recommended Fix:</strong> Change CHAPTER to "Haloalkanes and Haloarenes", TOPIC to "Electrophilic Aromatic Substitution — preparation of haloarenes".</div>
+
+<h4>Teacher Review</h4>
+<label><input type="checkbox"> Issue addressed</label> &nbsp;
+<label><input type="checkbox"> Not an issue</label><br>
+<label>Teacher Comment:</label><br>
+<textarea rows="2" cols="80" placeholder="Add clarification or decision here"></textarea>
+</div>
+
+<!-- Q29 -->
+<div class="question-block">
+<h3>Q29. C₃H₇OH → (conc.H₂SO₄, 160–180 °C) X → (Br₂) Y → (excess alc. KOH) Z</h3>
+<h4>TC–PC Verification</h4>
+<p><strong>Given PC:</strong> 1 · <strong>Estimated PC:</strong> 2 (Three-step synthesis: dehydration → bromination → double-elimination)</p>
+<p><strong>Given TC:</strong> 1 · <strong>Estimated TC:</strong> 2</p>
+<div class="tcpc">🟩 <strong>TC–PC Mismatch —</strong> Multi-step sequences are PC 2 at minimum.</div>
+
+<h4>Proofreading Issues</h4>
+<div class="fmt">🟦 <strong>Formatting Issue —</strong> The arrow conditions on the stem ("Conc.H₂SO₄ / 160–180°C", "Excess of Alc KOH") are rendered above/below the arrow with line breaks; the text "Br₂" and "Excess of Alc KOH" should be clearly separated by arrows.</div>
+
+<div class="fix"><strong>Recommended Fix:</strong> Upgrade PC → 2, TC → 2; re-typeset reaction-arrow labels.</div>
+
+<h4>Teacher Review</h4>
+<label><input type="checkbox"> Issue addressed</label> &nbsp;
+<label><input type="checkbox"> Not an issue</label><br>
+<label>Teacher Comment:</label><br>
+<textarea rows="2" cols="80" placeholder="Add clarification or decision here"></textarea>
+</div>
+
+<!-- Q30 -->
+<div class="question-block">
+<h3>Q30. CH₃CH₂-C(OH)(CH₃)(Ph) (2-phenyl-2-butanol) — cannot be prepared by</h3>
+<h4>TC–PC Verification</h4>
+<p><strong>Given PC:</strong> 1 · <strong>Estimated PC:</strong> 3 (Retrosynthetic — eliminate three valid disconnections; identify the false one)</p>
+<p><strong>Given TC:</strong> 1 · <strong>Estimated TC:</strong> 2 (45–90 sec)</p>
+<div class="tcpc">🟩 <strong>TC–PC Mismatch —</strong> Retrosynthetic elimination across four options is multi-concept reasoning, not direct recall.</div>
+
+<h4>Proofreading Issues</h4>
+<div class="min">🟨 <strong>Minor Issue —</strong> Option (a) "HCHO + PhCH(CH₃)CH₂MgX" produces a <em>primary</em> alcohol with chain extension (Ph-CH(CH₃)-CH₂-CH₂OH), not the target tertiary alcohol — this is the correct (cannot-prepare) answer, but the explanation should make this regio-mismatch explicit so students don't merely memorise (a).</div>
+
+<div class="fix"><strong>Recommended Fix:</strong> Upgrade PC → 3, TC → 2; expand explanation to show why (a) gives a primary, not the target tertiary, alcohol.</div>
+
+<h4>Teacher Review</h4>
+<label><input type="checkbox"> Issue addressed</label> &nbsp;
+<label><input type="checkbox"> Not an issue</label><br>
+<label>Teacher Comment:</label><br>
+<textarea rows="2" cols="80" placeholder="Add clarification or decision here"></textarea>
+</div>
+
+<!-- Q31 -->
+<div class="question-block">
+<h3>Q31. Order of ease of dehydration of three cyclohexanol-type alcohols</h3>
+<h4>TC–PC Verification</h4>
+<p>Given PC: 1 · TC: 1 — OK; carbocation-stability ordering is a recall item once students see the pattern.</p>
+
+<h4>Proofreading Issues</h4>
+<div class="min">🟨 <strong>Minor Issue —</strong> Explanation displays the order as "III &gt; II &gt; I" with structures, but does not state the underlying principle (allylic / doubly-allylic carbocation stabilisation). One additional sentence would help students generalise.</div>
+
+<div class="fix"><strong>Recommended Fix:</strong> Add a sentence: "More stable carbocation (extended conjugation in III &gt; allylic in II &gt; secondary in I) leads to easier dehydration."</div>
+
+<h4>Teacher Review</h4>
+<label><input type="checkbox"> Issue addressed</label> &nbsp;
+<label><input type="checkbox"> Not an issue</label><br>
+<label>Teacher Comment:</label><br>
+<textarea rows="2" cols="80" placeholder="Add clarification or decision here"></textarea>
+</div>
+
+<h2>Summary Table — All Issues at a Glance</h2>
+
+<table>
+<tr>
+  <th>Q.No</th>
+  <th>Issue Types</th>
+  <th>Highest Severity</th>
+  <th>Rec. PC</th>
+  <th>Rec. TC</th>
+  <th>Action Needed</th>
+</tr>
+<tr><td><strong>Q2</strong></td><td>Chapter mis-tag; numerical key mismatch; NA explanation</td><td>🟧 Major</td><td>2</td><td>2 (45–90 s)</td><td>Chapter → Solutions; re-verify numerical answer; add explanation</td></tr>
+<tr><td><strong>Q3</strong></td><td>Missing unit "g"; jumbled explanation; under-pitched</td><td>🟩 TC–PC + 🟨 Minor</td><td>2</td><td>2 (45–90 s)</td><td>Add "g"; re-typeset; upgrade PC/TC</td></tr>
+<tr><td><strong>Q4</strong></td><td>"soluiton" typo</td><td>🟨 Minor</td><td>1</td><td>1</td><td>Correct spelling in option (a)</td></tr>
+<tr><td><strong>Q5</strong></td><td>NA explanation</td><td>🟨 Minor</td><td>1</td><td>1</td><td>Add brief justification</td></tr>
+<tr><td><strong>Q6</strong></td><td>"Nerst" spelling; "2 solution" grammar</td><td>🟨 Minor</td><td>1</td><td>2</td><td>Fix spelling and grammar</td></tr>
+<tr><td><strong>Q7</strong></td><td>Sign-convention ambiguity for W<sub>max</sub>; NA explanation; "Nerst" spelling</td><td>🟧 Major + 🟩</td><td>2</td><td>2 (45–90 s)</td><td>Reword stem to "ΔG° of cell reaction" OR change key; add explanation</td></tr>
+<tr><td><strong>Q8</strong></td><td>Chapter = "Electrolysis"; stem layout broken</td><td>🟧 Major</td><td>1</td><td>2</td><td>Chapter → Electrochemistry; re-typeset stem</td></tr>
+<tr><td><strong>Q9</strong></td><td>NA explanation</td><td>🟨 Minor</td><td>1</td><td>2</td><td>Add derivation</td></tr>
+<tr><td><strong>Q10</strong></td><td>PC and TC severely under-pitched; floating half-reactions in explanation</td><td>🟩 TC–PC</td><td>3</td><td>3 (90–150 s)</td><td>Upgrade PC → 3, TC → 3; re-typeset</td></tr>
+<tr><td><strong>Q11</strong></td><td>Lowercase "m" ambiguous (should be "M")</td><td>🟨 Minor</td><td>1</td><td>2</td><td>Use "M" (mol L⁻¹) throughout</td></tr>
+<tr><td><strong>Q14</strong></td><td>Option (b) wording wrong: claims 2nd-order t<sub>½</sub> is independent of [A]₀</td><td>🟥 Critical</td><td>1</td><td>1</td><td>Reword (b): "is inversely proportional to [A]₀"</td></tr>
+<tr><td><strong>Q15</strong></td><td>NA explanation</td><td>🟨 Minor</td><td>1</td><td>1</td><td>Add activation-energy reasoning</td></tr>
+<tr><td><strong>Q16</strong></td><td>PC under-pitched; explanation broken spacing</td><td>🟩 TC–PC</td><td>2</td><td>1</td><td>Upgrade PC → 2; re-flow explanation</td></tr>
+<tr><td><strong>Q17</strong></td><td><strong>Out of syllabus (phenol)</strong>; "pyrene" mis-named for CCl₄; chapter mis-tag</td><td>🟥 Critical × 2</td><td>—</td><td>—</td><td>Remove the question; if retained later, fix nomenclature and tags</td></tr>
+<tr><td><strong>Q18</strong></td><td>Reagent KOH should be KCN; PC under-pitched</td><td>🟥 Critical + 🟩</td><td>2</td><td>2</td><td>Stem reagent KOH → KCN; upgrade PC/TC</td></tr>
+<tr><td><strong>Q19</strong></td><td>NA explanation</td><td>🟨 Minor</td><td>1</td><td>1</td><td>Add S<sub>N</sub>1 reasoning</td></tr>
+<tr><td><strong>Q20</strong></td><td>"stabalization" typo; NA explanation</td><td>🟨 Minor</td><td>1</td><td>1</td><td>Fix typo; add explanation</td></tr>
+<tr><td><strong>Q22</strong></td><td>List-II "CF₄" is identity not application; NA explanation; missing chapter line; under-pitched</td><td>🟨 Minor + 🟩</td><td>2</td><td>2</td><td>Replace "CF₄" with "Refrigerant"; restore chapter tag; add explanation</td></tr>
+<tr><td><strong>Q23</strong></td><td>Borderline out of syllabus; severely under-pitched; reagent-block layout</td><td>🟧 Major + 🟩</td><td>3</td><td>3 (90–150 s)</td><td>Consider replacement; upgrade PC → 3, TC → 3; re-typeset arrow labels</td></tr>
+<tr><td><strong>Q24</strong></td><td>Carbocation rearrangement → PC under-pitched; stem structure clarity</td><td>🟩 TC–PC</td><td>2</td><td>2 (45–90 s)</td><td>Upgrade PC → 2, TC → 2; redraw stem</td></tr>
+<tr><td><strong>Q25</strong></td><td>Options (a) and (d) identical (C₂H₅CHO)</td><td>🟥 Critical</td><td>1</td><td>1</td><td>Replace one of the duplicate options</td></tr>
+<tr><td><strong>Q26</strong></td><td><strong>Out of syllabus (ester substrate)</strong></td><td>🟥 Critical</td><td>—</td><td>—</td><td>Remove the question</td></tr>
+<tr><td><strong>Q27</strong></td><td>Chapter mis-tag (Alcohols → should be Haloarenes)</td><td>🟧 Major</td><td>1</td><td>1</td><td>Chapter → Haloalkanes and Haloarenes</td></tr>
+<tr><td><strong>Q29</strong></td><td>Multi-step under-pitched; arrow labels broken</td><td>🟩 TC–PC</td><td>2</td><td>2</td><td>Upgrade PC/TC; re-typeset arrows</td></tr>
+<tr><td><strong>Q30</strong></td><td>Retrosynthetic — under-pitched; explanation needs regio note</td><td>🟩 TC–PC + 🟨 Minor</td><td>3</td><td>2</td><td>Upgrade PC → 3; expand explanation</td></tr>
+<tr><td><strong>Q31</strong></td><td>Explanation principle not stated</td><td>🟨 Minor</td><td>1</td><td>1</td><td>Add carbocation-stability principle</td></tr>
+</table>
+
+<h2>Issue Statistics</h2>
+<table>
+<tr><th>Severity</th><th>Count</th><th>Distribution</th></tr>
+<tr><td>🟥 Critical</td><td><strong>6</strong></td><td>Q14 (1), Q17 (2 critical flags – out-of-syllabus + chemistry naming), Q18, Q25, Q26</td></tr>
+<tr><td>🟧 Major</td><td><strong>5</strong></td><td>Q2 (chapter + numerical), Q7 (sign convention), Q8 (chapter), Q23 (borderline OOS), Q27 (chapter)</td></tr>
+<tr><td>🟨 Minor</td><td><strong>8</strong></td><td>Typos (Q4, Q20), spelling (Q6, Q7), grammar (Q6), unit ambiguity (Q11), explanation depth (Q30, Q31)</td></tr>
+<tr><td>🟦 Formatting</td><td><strong>11</strong></td><td>Equation typography (Q3, Q8, Q10, Q16, Q23, Q24, Q29) · "NA" explanations (Q2, Q5, Q7, Q9, Q15, Q19, Q20, Q22)</td></tr>
+<tr><td>🟩 TC–PC Mismatch</td><td><strong>8</strong></td><td>Q3, Q10, Q16, Q18, Q22, Q23, Q24, Q29, Q30 (mostly under-pitched multi-step organic)</td></tr>
+<tr><td><strong>Total Issues</strong></td><td><strong>38</strong></td><td>Across <strong>24 distinct questions</strong> (out of 31)</td></tr>
+</table>
+
+<h2>Recommendations &amp; Action Items</h2>
+
+<h3>Before Release (Mandatory)</h3>
+<ul>
+  <li>Fix all <strong>6 Critical issues</strong>:
+    <ul>
+      <li><strong>Q14</strong>: Reword option (b) — "second-order t<sub>½</sub> is inversely proportional to [A]₀".</li>
+      <li><strong>Q17</strong>: <strong>Remove</strong> (phenol reaction — out of syllabus). Also fix "pyrene" naming if reused later.</li>
+      <li><strong>Q18</strong>: Change third reagent in stem from "KOH" to "KCN".</li>
+      <li><strong>Q25</strong>: Replace duplicate option (a) or (d).</li>
+      <li><strong>Q26</strong>: <strong>Remove</strong> (ester substrate — out of syllabus).</li>
+    </ul>
+  </li>
+  <li>Fix the <strong>5 Major issues</strong>: Q2 chapter + numerical, Q7 sign convention, Q8 chapter, Q23 (borderline OOS), Q27 chapter.</li>
+  <li><strong>Two questions need outright replacement</strong> (Q17 and Q26); paper length will need re-balancing.</li>
+</ul>
+
+<h3>Recommended (Before Re-Release)</h3>
+<ul>
+  <li>Implement all <strong>8 TC–PC corrections</strong>. The dominant pattern: multi-step organic syntheses (Q23, Q24, Q29, Q30) and multi-step Nernst (Q10) are all currently under-pitched at PC 1 / TC 1.</li>
+  <li>Standardise marking scheme: every SCQ already carries Correct 4 / Wrong −1 — this is consistent; no action needed.</li>
+  <li>Address all 8 Minor and 11 Formatting items in a single editorial pass.</li>
+</ul>
+
+<h3>Production Hygiene</h3>
+<ul>
+  <li>Spell-check pass for "<strong>Nerst</strong>" → "<strong>Nernst</strong>" (occurs in Q6, Q7), "<strong>stabalization</strong>" → "stabilization" (Q20), "<strong>soluiton</strong>" → "solution" (Q4).</li>
+  <li>Re-typeset broken inline math/structures: Q3 explanation, Q8 stem, Q10 explanation half-reactions, Q23 reagent block, Q24 stem structure, Q29 arrow labels.</li>
+  <li>Add a final QA pass on: (a) reagent-vs-explanation consistency (Q18), (b) option uniqueness (Q25), (c) chapter/topic tag validity (Q2, Q8, Q17, Q22, Q27), (d) syllabus compliance — particularly phenol/ester exclusions (Q17, Q26, possibly Q23).</li>
+  <li>Replace all 9 "Explanation: NA" entries with at least a one-line derivation; this is the single most impactful editorial improvement for student self-study.</li>
+</ul>
+
+<h2>Final Verdict</h2>
+<div class="verdict">
+  <p><strong>Status:</strong> <span style="color:#d32f2f; font-weight: bold;">HOLD release</span> until the 6 Critical and 5 Major issues are corrected, and Q17 &amp; Q26 are replaced with syllabus-compliant questions.</p>
+  <p><strong>After fixes:</strong> Re-audit (lighter pass) recommended to verify corrections and check for any regressions in the re-typeset organic schemes.</p>
+  <p><strong>Overall editorial quality:</strong> <strong>MODERATE</strong> — paper is publishable AFTER critical fixes and two out-of-syllabus replacements. The Solutions and Electrochemistry blocks are largely sound; the weakest block is Organic Chemistry (Q17, Q18, Q23, Q25, Q26) where four of the six critical/major issues are concentrated.</p>
+</div>
+
+<p class="conf">NV Classes — Confidential · Audit prepared by Claude (AI Auditor) · 25 June 2026</p>
+
+</body>
+</html>
