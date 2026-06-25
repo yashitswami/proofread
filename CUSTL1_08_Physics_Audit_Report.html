@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>NV Classes — CUSTL1-08 Physics Class XII Audit Report</title>
+<style>
+  body { font-family: "Segoe UI", Arial, sans-serif; max-width: 1100px; margin: 24px auto; padding: 0 18px; color: #1c2833; line-height: 1.5; }
+  h1 { color: #1b3a6b; border-bottom: 3px solid #1b3a6b; padding-bottom: 8px; margin-bottom: 4px; }
+  h2 { color: #1b3a6b; border-bottom: 1px solid #c5d4e8; padding-bottom: 4px; margin-top: 32px; }
+  h3 { color: #0b2545; margin-top: 24px; background: #eef3fa; padding: 8px 12px; border-left: 4px solid #1b3a6b; }
+  h4 { color: #1b3a6b; margin-bottom: 4px; }
+  .meta-table, .summary-table { border-collapse: collapse; width: 100%; margin: 12px 0; }
+  .meta-table td, .meta-table th, .summary-table td, .summary-table th { border: 1px solid #b0bec5; padding: 8px 10px; font-size: 14px; vertical-align: top; }
+  .meta-table th { background: #1b3a6b; color: #fff; text-align: left; }
+  .summary-table th { background: #1b3a6b; color: #fff; }
+  .summary-table tr:nth-child(even) { background: #f4f7fb; }
+  .legend { background: #f7f9fc; padding: 12px 16px; border-radius: 6px; border: 1px solid #d6dde6; }
+  .legend ul { list-style: none; padding-left: 0; margin: 4px 0; }
+  .legend li { margin: 4px 0; }
+  .crit { color: #c0392b; font-weight: bold; }
+  .major { color: #d35400; font-weight: bold; }
+  .minor { color: #b7950b; font-weight: bold; }
+  .format { color: #2471a3; font-weight: bold; }
+  .tcpc { color: #1e8449; font-weight: bold; }
+  .question-block { border: 1px solid #d6dde6; border-radius: 6px; padding: 14px 18px; margin: 16px 0; background: #fff; }
+  .question-block ul { margin: 6px 0 6px 18px; padding-left: 0; }
+  .submission-log { background: #fff8e7; padding: 12px 18px; border-left: 4px solid #f1c40f; border-radius: 4px; }
+  textarea, input[type="text"] { font-family: inherit; padding: 4px; border: 1px solid #b0bec5; border-radius: 3px; }
+  .teacher-review { background: #f4f7fb; padding: 8px 12px; border-radius: 4px; margin-top: 10px; }
+  .footer { margin-top: 40px; padding-top: 12px; border-top: 1px solid #c5d4e8; font-size: 12px; color: #555; text-align: center; }
+  .verdict { background: #fdedec; border-left: 4px solid #c0392b; padding: 12px 16px; border-radius: 4px; margin: 20px 0; }
+  .stat-table { width: 60%; }
+</style>
+</head>
+<body>
+
+<h1>NV Classes – JEE TC–PC + Proofreading Audit (Issues-Only)</h1>
+<h2 style="border:none; margin-top:6px;">Exam: JEE (Main/Advanced) — Class XII</h2>
+<p><em>Subjects Audited: Physics</em></p>
+
+<table class="meta-table">
+  <tr><th style="width:22%;">Question Paper</th><td>CUSTL1 – 08 Physics Class XII (27/06/2026)</td></tr>
+  <tr><th>Audit Type</th><td>Merged — TC–PC Verification + Editorial Proofreading</td></tr>
+  <tr><th>Subjects</th><td>Physics</td></tr>
+  <tr><th>Syllabus</th><td>Electrostatics, Capacitors, Current Electricity, Magnetic Effect of Current, Magnetism and Matter, Electromagnetic Induction</td></tr>
+  <tr><th>Total Questions Audited</th><td>30 (Physics SCQ)</td></tr>
+  <tr><th>Issues Identified</th><td>17 flags across 14 questions (<span class="crit">■ Critical 1</span> · <span class="major">■ Major 1</span> · <span class="minor">■ Minor 3</span> · <span class="format">■ Formatting 1</span> · <span class="tcpc">■ TC–PC Mismatch 11</span>)</td></tr>
+  <tr><th>Prepared For</th><td>NV Classes</td></tr>
+  <tr><th>Prepared By</th><td>Claude (AI Auditor)</td></tr>
+  <tr><th>Date of Audit</th><td>25 June 2026</td></tr>
+</table>
+
+<p><em>Confidential — For Internal Academic Use</em></p>
+
+<h2>Severity Legend</h2>
+<div class="legend">
+<ul>
+  <li><span class="crit">■ Critical Issue</span> — Affects correctness or meaning; must be fixed immediately.</li>
+  <li><span class="major">■ Major Issue</span> — Affects student understanding or solution path.</li>
+  <li><span class="minor">■ Minor Issue</span> — Small error; does not affect meaning but needs correction.</li>
+  <li><span class="format">■ Formatting Issue</span> — Layout, spacing, alignment, symbol, or typography issue.</li>
+  <li><span class="tcpc">■ TC–PC Mismatch</span> — Incorrect process-complexity (PC) or time-complexity (TC) calibration.</li>
+</ul>
+</div>
+
+<h2>Executive Summary</h2>
+<p>A merged audit (TC–PC verification + editorial proofreading) was performed on the CUSTL1 – 08 Physics Class XII paper dated 27 June 2026. All 30 Physics SCQ items were checked for editorial accuracy, mathematical correctness, internal consistency of stem–options–key–explanation, and difficulty calibration against the PC/TC scheme.</p>
+
+<h4>Headline Findings</h4>
+<ul>
+  <li><strong>One critical issue</strong> — Q6 explanation begins with the stray fragment "= 74 μT" which is unconnected to the derivation and will mislead students.</li>
+  <li><strong>One major issue</strong> — Q21 is mis-tagged under <em>Magnetic force and field / Ampere's law</em> when it is purely a magnetic-dipole problem (torque and work on a magnet in a uniform field) belonging to the <em>Magnetism</em> chapter.</li>
+  <li><strong>Eleven TC–PC mismatches</strong> — predominantly TC under-rating. Many multi-step network/derivation problems have been placed in the 0–45 sec bucket, which is unrealistic. Several PC tags labelled "Basic theory / formula (1)" actually require single-concept application (PC 2) or multi-concept reasoning (PC 3).</li>
+  <li><strong>Marking scheme is consistent</strong> across all 30 questions (Correct = 4, Wrong = −1).</li>
+  <li><strong>Syllabus coverage is clean</strong> — all 30 questions lie within the declared syllabus.</li>
+  <li><strong>Overall editorial quality: GOOD</strong> — the paper is mathematically sound; the main work is TC/PC re-calibration and one explanation cleanup.</li>
+  <li><strong>Recommended action:</strong> Fix the 1 Critical and 1 Major issue, recalibrate the 11 TC–PC items, then release.</li>
+</ul>
+
+<h2>Submission Log</h2>
+<div class="submission-log">
+  <p>Teacher Name: <input type="text" size="40"></p>
+  <p>Date: <input type="text" size="20"></p>
+  <p>Paper Code / Batch: <input type="text" size="30"> (suggested: CUSTL1-08)</p>
+  <p>Remarks: <br><textarea rows="3" cols="80" placeholder="Add overall remarks here"></textarea></p>
+</div>
+
+<h2>Issues by Question</h2>
+
+<!-- Q1 -->
+<div class="question-block">
+  <h3>Q1. Equal charges q at corners of a square — charge at centre for equilibrium [Physics SCQ]</h3>
+
+  <h4>TC–PC Verification</h4>
+  <p><strong>Given PC:</strong> Basic theory / formula (1)</p>
+  <p><strong>Estimated PC:</strong> Basic application (2)</p>
+  <p><strong>Given TC:</strong> 45–90 sec (2)</p>
+  <p><strong>Estimated TC:</strong> 45–90 sec (2) — OK</p>
+  <p><strong>TC–PC Severity:</strong> <span class="tcpc">■ TC–PC Mismatch</span></p>
+  <p><strong>Justification:</strong> The student must (i) compute net force on a corner charge from the other three (using Coulomb's law with geometry), (ii) resolve along the diagonal, and (iii) equate to the force from the central charge. This is a single-concept application of Coulomb's law in a 2-D geometry — not a direct formula recall.</p>
+
+  <h4>Proofreading Issues</h4>
+  <ul>
+    <li><span class="minor">■ Minor Issue:</span> TOPIC label is "Electric charges" — too generic. Re-tag to "Coulomb's Law / Equilibrium of Charges" for cleaner syllabus mapping.</li>
+  </ul>
+
+  <h4>Recommended Fix</h4>
+  <p>Upgrade PC to 2 (Basic application); refine TOPIC to "Coulomb's Law — Equilibrium of Charges".</p>
+
+  <div class="teacher-review">
+    <label><input type="checkbox"> Issue addressed / Not an issue</label><br>
+    <label>Teacher Comment:</label><br>
+    <textarea rows="2" cols="80"></textarea>
+  </div>
+</div>
+
+<!-- Q2 -->
+<div class="question-block">
+  <h3>Q2. Potential V = ½(y² − 4x), find field at (1, 1) [Physics SCQ]</h3>
+
+  <h4>TC–PC Verification</h4>
+  <p><strong>Given PC:</strong> Basic theory / formula (1)</p>
+  <p><strong>Estimated PC:</strong> Basic application (2)</p>
+  <p><strong>Given TC:</strong> 0–45 sec (1)</p>
+  <p><strong>Estimated TC:</strong> 45–90 sec (2)</p>
+  <p><strong>TC–PC Severity:</strong> <span class="tcpc">■ TC–PC Mismatch</span></p>
+  <p><strong>Justification:</strong> Requires computing two partial derivatives (∂V/∂x and ∂V/∂y), substituting the point (1, 1), and assembling the vector. Two-step calculus — not a direct formula recall.</p>
+
+  <h4>Recommended Fix</h4>
+  <p>Upgrade PC to 2 and TC to 2 (45–90 sec).</p>
+
+  <div class="teacher-review">
+    <label><input type="checkbox"> Issue addressed / Not an issue</label><br>
+    <label>Teacher Comment:</label><br>
+    <textarea rows="2" cols="80"></textarea>
+  </div>
+</div>
+
+<!-- Q4 -->
+<div class="question-block">
+  <h3>Q4. Effective resistance between A and B in a 6-resistor network [Physics SCQ]</h3>
+
+  <h4>TC–PC Verification</h4>
+  <p><strong>Given PC:</strong> Basic application (2)</p>
+  <p><strong>Estimated PC:</strong> Moderate level (3)</p>
+  <p><strong>Given TC:</strong> 0–45 sec (1)</p>
+  <p><strong>Estimated TC:</strong> 90–150 sec (3)</p>
+  <p><strong>TC–PC Severity:</strong> <span class="tcpc">■ TC–PC Mismatch</span></p>
+  <p><strong>Justification:</strong> Severe under-rating. The network is not a simple series/parallel reduction — it requires recognising symmetry (the explanation itself uses "charge x passing through AD will entirely pass to DA" reasoning), detaching a node, then performing two reductions. No competent student finishes this inside 45 seconds.</p>
+
+  <h4>Recommended Fix</h4>
+  <p>Upgrade PC to 3 (Moderate level) and TC to 3 (90–150 sec / 1.5–3 min).</p>
+
+  <div class="teacher-review">
+    <label><input type="checkbox"> Issue addressed / Not an issue</label><br>
+    <label>Teacher Comment:</label><br>
+    <textarea rows="2" cols="80"></textarea>
+  </div>
+</div>
+
+<!-- Q5 -->
+<div class="question-block">
+  <h3>Q5. Ideal ammeter and voltmeter readings in a circuit [Physics SCQ]</h3>
+
+  <h4>TC–PC Verification</h4>
+  <p><strong>Given PC:</strong> Basic theory / formula (1)</p>
+  <p><strong>Estimated PC:</strong> Basic application (2)</p>
+  <p><strong>Given TC:</strong> 45–90 sec (2)</p>
+  <p><strong>Estimated TC:</strong> 45–90 sec (2) — OK</p>
+  <p><strong>TC–PC Severity:</strong> <span class="tcpc">■ TC–PC Mismatch</span></p>
+  <p><strong>Justification:</strong> Requires equivalent-resistance calculation, total current via Ohm's law, current division through 5 Ω branch, then voltmeter reading across 1.25 Ω. That is multi-step circuit analysis — application, not direct formula.</p>
+
+  <h4>Recommended Fix</h4>
+  <p>Upgrade PC to 2 (Basic application).</p>
+
+  <div class="teacher-review">
+    <label><input type="checkbox"> Issue addressed / Not an issue</label><br>
+    <label>Teacher Comment:</label><br>
+    <textarea rows="2" cols="80"></textarea>
+  </div>
+</div>
+
+<!-- Q6 -->
+<div class="question-block">
+  <h3>Q6. Magnetic induction at centre O of a composite circular arc [Physics SCQ]</h3>
+
+  <h4>Proofreading Issues</h4>
+  <ul>
+    <li><span class="crit">■ Critical Issue:</span> The explanation begins with a stray, unconnected line "= 74 μT" before the derivation. This number does not correspond to any quantity in the problem (no numerical values for I, a, b are given in the stem) and is almost certainly leftover text from another question or an OCR artefact baked into the source. Students will be confused by the floating numerical answer immediately above a symbolic derivation.</li>
+    <li><span class="minor">■ Minor Issue:</span> The expression in option (a) prints "μ₀l/2a + μ₀I/2b" — note the lowercase "l" vs uppercase "I" inconsistency for the current symbol within the same option set. Standardise to a single glyph (I).</li>
+  </ul>
+
+  <h4>Recommended Fix</h4>
+  <p>Delete the stray "= 74 μT" line from the explanation. Standardise the current symbol to "I" in all four options.</p>
+
+  <div class="teacher-review">
+    <label><input type="checkbox"> Issue addressed / Not an issue</label><br>
+    <label>Teacher Comment:</label><br>
+    <textarea rows="2" cols="80"></textarea>
+  </div>
+</div>
+
+<!-- Q7 -->
+<div class="question-block">
+  <h3>Q7. Force on 10 cm of wire Q from two parallel wires R (20 A) and P (30 A) [Physics SCQ]</h3>
+
+  <h4>TC–PC Verification</h4>
+  <p><strong>Given PC:</strong> Basic application (2)</p>
+  <p><strong>Estimated PC:</strong> Basic application (2) — OK</p>
+  <p><strong>Given TC:</strong> 0–45 sec (1)</p>
+  <p><strong>Estimated TC:</strong> 45–90 sec (2)</p>
+  <p><strong>TC–PC Severity:</strong> <span class="tcpc">■ TC–PC Mismatch</span></p>
+  <p><strong>Justification:</strong> Two separate F = (μ₀ I₁ I₂ L)/(2π d) computations (one each from R and P), with attention to opposing directions and a subtraction, plus the 10 cm length factor. Realistic time 60–80 sec.</p>
+
+  <h4>Recommended Fix</h4>
+  <p>Upgrade TC to 2 (45–90 sec).</p>
+
+  <div class="teacher-review">
+    <label><input type="checkbox"> Issue addressed / Not an issue</label><br>
+    <label>Teacher Comment:</label><br>
+    <textarea rows="2" cols="80"></textarea>
+  </div>
+</div>
+
+<!-- Q10 -->
+<div class="question-block">
+  <h3>Q10. Motional emf of a rod rotating as conical pendulum [Physics SCQ]</h3>
+
+  <h4>TC–PC Verification</h4>
+  <p><strong>Given PC:</strong> Basic application (2)</p>
+  <p><strong>Estimated PC:</strong> Moderate level (3)</p>
+  <p><strong>Given TC:</strong> 0–45 sec (1)</p>
+  <p><strong>Estimated TC:</strong> 90–150 sec (3)</p>
+  <p><strong>TC–PC Severity:</strong> <span class="tcpc">■ TC–PC Mismatch</span></p>
+  <p><strong>Justification:</strong> Severely under-rated. The provided solution itself uses ε = ∫(v × B)·dl with vector cross products in 3-D, an integration over the rod length, and finally arrives at (1/2)BωL² sin²θ. The "Alternate Method" using closed-loop net emf also requires multi-concept reasoning. This is clearly multi-concept and well above a 45-second item.</p>
+
+  <h4>Recommended Fix</h4>
+  <p>Upgrade PC to 3 (Moderate level) and TC to 3 (90–150 sec).</p>
+
+  <div class="teacher-review">
+    <label><input type="checkbox"> Issue addressed / Not an issue</label><br>
+    <label>Teacher Comment:</label><br>
+    <textarea rows="2" cols="80"></textarea>
+  </div>
+</div>
+
+<!-- Q16 -->
+<div class="question-block">
+  <h3>Q16. Distance from surface of uniformly charged sphere where V = ½ V_centre [Physics SCQ]</h3>
+
+  <h4>TC–PC Verification</h4>
+  <p><strong>Given PC:</strong> Basic application (2)</p>
+  <p><strong>Estimated PC:</strong> Basic application (2) — OK</p>
+  <p><strong>Given TC:</strong> 0–45 sec (1)</p>
+  <p><strong>Estimated TC:</strong> 45–90 sec (2)</p>
+  <p><strong>TC–PC Severity:</strong> <span class="tcpc">■ TC–PC Mismatch</span></p>
+  <p><strong>Justification:</strong> Requires (i) recalling V_centre = (3/2)(kQ/R), (ii) writing V_outside = kQ/x, (iii) solving kQ/x = (3/4)(kQ/R) ⇒ x = 4R/3, (iv) subtracting R to get distance from surface = R/3. Four sequential steps — comfortably in the 45–90 sec band.</p>
+
+  <h4>Recommended Fix</h4>
+  <p>Upgrade TC to 2 (45–90 sec).</p>
+
+  <div class="teacher-review">
+    <label><input type="checkbox"> Issue addressed / Not an issue</label><br>
+    <label>Teacher Comment:</label><br>
+    <textarea rows="2" cols="80"></textarea>
+  </div>
+</div>
+
+<!-- Q20 -->
+<div class="question-block">
+  <h3>Q20. Variation of ∮B·dℓ vs r for a cylindrical wire with uniform current [Physics SCQ]</h3>
+
+  <h4>TC–PC Verification</h4>
+  <p><strong>Given PC:</strong> Basic application (2)</p>
+  <p><strong>Estimated PC:</strong> Basic application (2) — OK</p>
+  <p><strong>Given TC:</strong> 0–45 sec (1)</p>
+  <p><strong>Estimated TC:</strong> 45–90 sec (2)</p>
+  <p><strong>TC–PC Severity:</strong> <span class="tcpc">■ TC–PC Mismatch</span></p>
+  <p><strong>Justification:</strong> Student must derive enclosed current for r &lt; R (∝ r²), recognise μ₀I_enc gives an r² behaviour, then switch to constant μ₀I for r &gt; R, and finally match the correct one out of four similar-looking graph options. Graph-discrimination items are reliably 60–90 sec.</p>
+
+  <h4>Recommended Fix</h4>
+  <p>Upgrade TC to 2 (45–90 sec).</p>
+
+  <div class="teacher-review">
+    <label><input type="checkbox"> Issue addressed / Not an issue</label><br>
+    <label>Teacher Comment:</label><br>
+    <textarea rows="2" cols="80"></textarea>
+  </div>
+</div>
+
+<!-- Q21 -->
+<div class="question-block">
+  <h3>Q21. Work to turn a magnet by 60° is W — torque required to hold it [Physics SCQ]</h3>
+
+  <h4>Proofreading Issues</h4>
+  <ul>
+    <li><span class="major">■ Major Issue:</span> CHAPTER is tagged "Magnetic force and field" and TOPIC is "Ampere's law and its applications". Both are wrong. The question is purely a magnetic-dipole problem (work and torque on a bar magnet of moment m in a uniform field B): W = mB(1 − cos60°), τ = mB sin60°. It has nothing to do with Ampere's law. The correct mapping is CHAPTER = "Magnetism and Matter" (or "Magnetism"), TOPIC = "Torque and Work on a Magnetic Dipole". The current tag will badly skew chapter-wise analytics and student-facing topic mapping.</li>
+  </ul>
+
+  <h4>Recommended Fix</h4>
+  <p>Change CHAPTER to "Magnetism and Matter" and TOPIC to "Torque and Work on a Magnetic Dipole".</p>
+
+  <div class="teacher-review">
+    <label><input type="checkbox"> Issue addressed / Not an issue</label><br>
+    <label>Teacher Comment:</label><br>
+    <textarea rows="2" cols="80"></textarea>
+  </div>
+</div>
+
+<!-- Q22 -->
+<div class="question-block">
+  <h3>Q22. Rotating diametric rod in a ring with R₁ and R₂ — current through R₁ [Physics SCQ]</h3>
+
+  <h4>TC–PC Verification</h4>
+  <p><strong>Given PC:</strong> Basic application (2)</p>
+  <p><strong>Estimated PC:</strong> Basic application (2) — OK</p>
+  <p><strong>Given TC:</strong> 0–45 sec (1)</p>
+  <p><strong>Estimated TC:</strong> 45–90 sec (2)</p>
+  <p><strong>TC–PC Severity:</strong> <span class="tcpc">■ TC–PC Mismatch</span></p>
+  <p><strong>Justification:</strong> The student must (i) compute the motional emf of the rotating rod ε = (1/2)Bωr², (ii) recognise that R₁ and R₂ form two independent parallel paths across the same emf source (rod is resistanceless), and (iii) apply Ohm's law to R₁. Three sequential reasoning steps — comfortably 50–80 sec.</p>
+
+  <h4>Recommended Fix</h4>
+  <p>Upgrade TC to 2 (45–90 sec).</p>
+
+  <div class="teacher-review">
+    <label><input type="checkbox"> Issue addressed / Not an issue</label><br>
+    <label>Teacher Comment:</label><br>
+    <textarea rows="2" cols="80"></textarea>
+  </div>
+</div>
+
+<!-- Q27 -->
+<div class="question-block">
+  <h3>Q27. Equivalent capacitance across A and B with separations d, 2d, 3d [Physics SCQ]</h3>
+
+  <h4>TC–PC Verification</h4>
+  <p><strong>Given PC:</strong> Basic theory / formula (1)</p>
+  <p><strong>Estimated PC:</strong> Basic application (2)</p>
+  <p><strong>Given TC:</strong> 45–90 sec (2)</p>
+  <p><strong>Estimated TC:</strong> 45–90 sec (2) — OK</p>
+  <p><strong>TC–PC Severity:</strong> <span class="tcpc">■ TC–PC Mismatch</span></p>
+  <p><strong>Justification:</strong> Requires conceptual recognition that plates 2 and 3 are equipotential and do not form a capacitor — non-trivial. Then series combination of the two effective capacitors. Single-concept application, not direct formula.</p>
+
+  <h4>Recommended Fix</h4>
+  <p>Upgrade PC to 2 (Basic application).</p>
+
+  <div class="teacher-review">
+    <label><input type="checkbox"> Issue addressed / Not an issue</label><br>
+    <label>Teacher Comment:</label><br>
+    <textarea rows="2" cols="80"></textarea>
+  </div>
+</div>
+
+<!-- Q28 -->
+<div class="question-block">
+  <h3>Q28. Two identical conducting rings rolling oppositely — PD between highest points [Physics SCQ]</h3>
+
+  <h4>TC–PC Verification</h4>
+  <p><strong>Given PC:</strong> Basic application (2)</p>
+  <p><strong>Estimated PC:</strong> Moderate level (3)</p>
+  <p><strong>Given TC:</strong> 0–45 sec (1)</p>
+  <p><strong>Estimated TC:</strong> 90–150 sec (3)</p>
+  <p><strong>TC–PC Severity:</strong> <span class="tcpc">■ TC–PC Mismatch</span></p>
+  <p><strong>Justification:</strong> Severely under-rated. Student must (i) treat each rolling ring as a rotating conductor with the contact point momentarily at rest, (ii) use the (1/2)Bω(2R)² motional-emf result, (iii) recognise that contact points of both rings are at equal potential (V₁ = V₃), (iv) combine the two rings' top–bottom emfs with opposite signs to get 4BvR. Multi-concept reasoning — JEE Main moderate.</p>
+
+  <h4>Recommended Fix</h4>
+  <p>Upgrade PC to 3 (Moderate level) and TC to 3 (90–150 sec).</p>
+
+  <div class="teacher-review">
+    <label><input type="checkbox"> Issue addressed / Not an issue</label><br>
+    <label>Teacher Comment:</label><br>
+    <textarea rows="2" cols="80"></textarea>
+  </div>
+</div>
+
+<!-- Q29 -->
+<div class="question-block">
+  <h3>Q29. Ratio B₁ : B₂ : B₃ at centre P for three composite arc–straight wire cases [Physics SCQ]</h3>
+
+  <h4>TC–PC Verification</h4>
+  <p><strong>Given PC:</strong> Basic theory / formula (1)</p>
+  <p><strong>Estimated PC:</strong> Moderate level (3)</p>
+  <p><strong>Given TC:</strong> 45–90 sec (2)</p>
+  <p><strong>Estimated TC:</strong> 90–150 sec (3)</p>
+  <p><strong>TC–PC Severity:</strong> <span class="tcpc">■ TC–PC Mismatch</span></p>
+  <p><strong>Justification:</strong> Three separate computations (each involving a fractional arc plus contributions from semi-infinite/infinite straight segments via Biot–Savart), with sign conventions (⊙ vs ⊗) and ratio formation. The provided solution itself spans multiple steps including the 3/4 arc analysis in case 3. This is decisively a multi-concept item; the PC = 1 ("Basic theory / formula") tag is incorrect and the 45–90 sec TC is also tight.</p>
+
+  <h4>Proofreading Issues</h4>
+  <ul>
+    <li><span class="minor">■ Minor Issue:</span> The figure caption ("Figure shows three case:") has a grammatical slip — should read "three cases:".</li>
+  </ul>
+
+  <h4>Recommended Fix</h4>
+  <p>Upgrade PC to 3 (Moderate level) and TC to 3 (90–150 sec). Correct the typo "three case" → "three cases".</p>
+
+  <div class="teacher-review">
+    <label><input type="checkbox"> Issue addressed / Not an issue</label><br>
+    <label>Teacher Comment:</label><br>
+    <textarea rows="2" cols="80"></textarea>
+  </div>
+</div>
+
+<!-- Q30 -->
+<div class="question-block">
+  <h3>Q30. Balanced Wheatstone bridge — interchange cell and galvanometer [Physics SCQ]</h3>
+
+  <h4>TC–PC Verification</h4>
+  <p><strong>Given PC:</strong> Basic application (2)</p>
+  <p><strong>Estimated PC:</strong> Basic theory / formula (1)</p>
+  <p><strong>Given TC:</strong> 0–45 sec (1)</p>
+  <p><strong>Estimated TC:</strong> 0–45 sec (1) — OK</p>
+  <p><strong>TC–PC Severity:</strong> <span class="tcpc">■ TC–PC Mismatch</span></p>
+  <p><strong>Justification:</strong> The explanation reads "In a Wheatstone bridge, the deflection in the galvanometer does not change if the battery and galvanometer are interchanged." That is a direct theory statement (a well-known property of the balanced Wheatstone bridge). No calculation needed — PC = 1 is the right level, not PC = 2.</p>
+
+  <h4>Recommended Fix</h4>
+  <p>Downgrade PC to 1 (Basic theory / formula).</p>
+
+  <div class="teacher-review">
+    <label><input type="checkbox"> Issue addressed / Not an issue</label><br>
+    <label>Teacher Comment:</label><br>
+    <textarea rows="2" cols="80"></textarea>
+  </div>
+</div>
+
+<h2>Summary Table — All Issues at a Glance</h2>
+<table class="summary-table">
+  <tr>
+    <th>Q.No</th>
+    <th>Subject</th>
+    <th>Issue Types</th>
+    <th>Highest Severity</th>
+    <th>Recommended PC</th>
+    <th>Recommended TC</th>
+    <th>Action Needed</th>
+  </tr>
+  <tr>
+    <td>Q1</td><td>Physics</td>
+    <td>TC–PC; topic too generic</td>
+    <td><span class="tcpc">■ TC–PC</span></td>
+    <td>2 (application)</td>
+    <td>2 (45–90 s) — OK</td>
+    <td>PC → 2; refine TOPIC</td>
+  </tr>
+  <tr>
+    <td>Q2</td><td>Physics</td>
+    <td>PC and TC under-rated</td>
+    <td><span class="tcpc">■ TC–PC</span></td>
+    <td>2 (application)</td>
+    <td>2 (45–90 s)</td>
+    <td>PC → 2, TC → 2</td>
+  </tr>
+  <tr>
+    <td>Q4</td><td>Physics</td>
+    <td>PC and TC severely under-rated</td>
+    <td><span class="tcpc">■ TC–PC</span></td>
+    <td>3 (moderate)</td>
+    <td>3 (90–150 s)</td>
+    <td>PC → 3, TC → 3</td>
+  </tr>
+  <tr>
+    <td>Q5</td><td>Physics</td>
+    <td>PC under-rated</td>
+    <td><span class="tcpc">■ TC–PC</span></td>
+    <td>2 (application)</td>
+    <td>2 (45–90 s) — OK</td>
+    <td>PC → 2</td>
+  </tr>
+  <tr>
+    <td>Q6</td><td>Physics</td>
+    <td>Stray "= 74 μT" in explanation; symbol inconsistency in options</td>
+    <td><span class="crit">■ Critical</span></td>
+    <td>—</td>
+    <td>—</td>
+    <td>Delete stray line; standardise I/l</td>
+  </tr>
+  <tr>
+    <td>Q7</td><td>Physics</td>
+    <td>TC under-rated</td>
+    <td><span class="tcpc">■ TC–PC</span></td>
+    <td>2 (application)</td>
+    <td>2 (45–90 s)</td>
+    <td>TC → 2</td>
+  </tr>
+  <tr>
+    <td>Q10</td><td>Physics</td>
+    <td>PC and TC severely under-rated</td>
+    <td><span class="tcpc">■ TC–PC</span></td>
+    <td>3 (moderate)</td>
+    <td>3 (90–150 s)</td>
+    <td>PC → 3, TC → 3</td>
+  </tr>
+  <tr>
+    <td>Q16</td><td>Physics</td>
+    <td>TC under-rated</td>
+    <td><span class="tcpc">■ TC–PC</span></td>
+    <td>2 (application) — OK</td>
+    <td>2 (45–90 s)</td>
+    <td>TC → 2</td>
+  </tr>
+  <tr>
+    <td>Q20</td><td>Physics</td>
+    <td>TC under-rated</td>
+    <td><span class="tcpc">■ TC–PC</span></td>
+    <td>2 (application) — OK</td>
+    <td>2 (45–90 s)</td>
+    <td>TC → 2</td>
+  </tr>
+  <tr>
+    <td>Q21</td><td>Physics</td>
+    <td>CHAPTER and TOPIC both wrongly tagged</td>
+    <td><span class="major">■ Major</span></td>
+    <td>—</td>
+    <td>—</td>
+    <td>CHAPTER → Magnetism and Matter; TOPIC → Torque/Work on dipole</td>
+  </tr>
+  <tr>
+    <td>Q22</td><td>Physics</td>
+    <td>TC under-rated</td>
+    <td><span class="tcpc">■ TC–PC</span></td>
+    <td>2 (application) — OK</td>
+    <td>2 (45–90 s)</td>
+    <td>TC → 2</td>
+  </tr>
+  <tr>
+    <td>Q27</td><td>Physics</td>
+    <td>PC under-rated</td>
+    <td><span class="tcpc">■ TC–PC</span></td>
+    <td>2 (application)</td>
+    <td>2 (45–90 s) — OK</td>
+    <td>PC → 2</td>
+  </tr>
+  <tr>
+    <td>Q28</td><td>Physics</td>
+    <td>PC and TC severely under-rated</td>
+    <td><span class="tcpc">■ TC–PC</span></td>
+    <td>3 (moderate)</td>
+    <td>3 (90–150 s)</td>
+    <td>PC → 3, TC → 3</td>
+  </tr>
+  <tr>
+    <td>Q29</td><td>Physics</td>
+    <td>PC and TC under-rated; typo "case" → "cases"</td>
+    <td><span class="tcpc">■ TC–PC</span></td>
+    <td>3 (moderate)</td>
+    <td>3 (90–150 s)</td>
+    <td>PC → 3, TC → 3; fix typo</td>
+  </tr>
+  <tr>
+    <td>Q30</td><td>Physics</td>
+    <td>PC over-rated for direct theory statement</td>
+    <td><span class="tcpc">■ TC–PC</span></td>
+    <td>1 (theory)</td>
+    <td>1 (0–45 s) — OK</td>
+    <td>PC → 1</td>
+  </tr>
+</table>
+
+<h2>Issue Statistics</h2>
+<table class="summary-table stat-table">
+  <tr><th>Severity</th><th>Count</th><th>Distribution</th></tr>
+  <tr><td><span class="crit">■ Critical</span></td><td>1</td><td>Q6 (explanation cleanup)</td></tr>
+  <tr><td><span class="major">■ Major</span></td><td>1</td><td>Q21 (chapter/topic mis-tag)</td></tr>
+  <tr><td><span class="minor">■ Minor</span></td><td>3</td><td>Q1 (topic too generic), Q6 (I vs l), Q29 (typo)</td></tr>
+  <tr><td><span class="format">■ Formatting</span></td><td>1</td><td>Q6 (symbol inconsistency in options)</td></tr>
+  <tr><td><span class="tcpc">■ TC–PC Mismatch</span></td><td>11</td><td>Q1, Q2, Q4, Q5, Q7, Q10, Q16, Q20, Q22, Q27, Q28, Q29, Q30 (under- or over-rated)</td></tr>
+  <tr><td><strong>Total</strong></td><td><strong>17</strong></td><td>Across 14 distinct questions (out of 30)</td></tr>
+</table>
+
+<h2>Out-of-Syllabus Check</h2>
+<p>All 30 questions lie within the declared syllabus: <em>Electrostatics, Capacitors, Current Electricity, Magnetic Effect of Current, Magnetism and Matter, Electromagnetic Induction.</em> No out-of-syllabus items were detected.</p>
+
+<h2>Recommendations &amp; Action Items</h2>
+
+<h4>Before Release (Mandatory)</h4>
+<ul>
+  <li>Fix the 1 <span class="crit">■ Critical</span> issue in Q6 — remove the stray "= 74 μT" line from the explanation.</li>
+  <li>Fix the 1 <span class="major">■ Major</span> mis-tag in Q21 — reassign CHAPTER to "Magnetism and Matter" and TOPIC to "Torque and Work on a Magnetic Dipole".</li>
+</ul>
+
+<h4>Recommended (Before Re-Release)</h4>
+<ul>
+  <li>Implement the 11 <span class="tcpc">■ TC–PC</span> recalibrations. The dominant pattern is TC under-rating on multi-step calculus/circuit/graph items wrongly placed in the 0–45 sec bucket — these need TC = 2 or TC = 3. Three items (Q4, Q10, Q28, Q29) also need PC upgraded to 3 (Moderate). Q30 needs PC downgraded to 1.</li>
+  <li>Address the 3 <span class="minor">■ Minor</span> items (Q1 topic too generic, Q6 current-symbol inconsistency, Q29 "case" → "cases").</li>
+</ul>
+
+<h4>Production Hygiene</h4>
+<ul>
+  <li>The marking scheme is uniform (4 / −1) across all 30 items — no change needed.</li>
+  <li>Consider a final QA pass on (a) consistency of the current symbol (I vs l) across magnetic-field options, and (b) chapter/topic tags vs. actual content (one slip already detected in Q21).</li>
+</ul>
+
+<h2>Final Verdict</h2>
+<div class="verdict">
+  <p><strong>Status:</strong> <strong>RELEASE-READY after the 1 Critical fix (Q6 explanation) and 1 Major fix (Q21 chapter/topic).</strong></p>
+  <p><strong>After fixes:</strong> A lighter re-audit is recommended to confirm the TC/PC recalibration and check for any introduced regressions, particularly on the eight TC-under-rated items.</p>
+  <p><strong>Overall editorial quality:</strong> <strong>GOOD</strong> — answer keys and explanations are mathematically sound; the paper's main weakness is TC/PC calibration, not correctness.</p>
+</div>
+
+<div class="footer">
+  NV Classes — Confidential · CUSTL1 – 08 Physics Class XII Audit · 25 June 2026
+</div>
+
+</body>
+</html>
